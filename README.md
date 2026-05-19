@@ -34,7 +34,7 @@ This repository is structured for [HACS](https://hacs.xyz/) custom repository in
 1. Install [HACS](https://hacs.xyz/docs/setup/download/) if you have not already.
 2. Open **HACS → Integrations** (top right menu → **Custom repositories**).
 3. Add this repository:
-   - **Repository:** `https://github.com/noahliby/hass-teslamate-integration`
+   - **Repository:** `https://gitlab.iefi.xyz/bhghdhfh/hass-teslamate-integration`
    - **Category:** Integration
 4. Click **Add**.
 
