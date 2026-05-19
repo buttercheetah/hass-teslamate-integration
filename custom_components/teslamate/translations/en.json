@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TeslaMate",
+        "description": "Connect to TeslaMate via MQTT. The MQTT broker must already be configured in Home Assistant.",
+        "data": {
+          "topic_prefix": "Topic prefix"
+        },
+        "data_description": {
+          "topic_prefix": "Path before /cars/ in your MQTT topics (e.g. teslamate or teslamate/teslamate)"
+        }
+      }
+    },
+    "error": {
+      "mqtt_not_configured": "MQTT integration is not configured. Add it under Settings → Devices & services → Add integration → MQTT.",
+      "invalid_topic_prefix": "Each segment of the topic prefix may only contain letters, numbers, underscores, and hyphens (slashes allowed between segments)."
+    },
+    "abort": {
+      "already_configured": "TeslaMate is already configured."
+    }
+  }
+}

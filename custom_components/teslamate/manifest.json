@@ -1,0 +1,12 @@
+{
+  "domain": "teslamate",
+  "name": "TeslaMate",
+  "codeowners": ["@noahliby"],
+  "config_flow": true,
+  "dependencies": ["mqtt"],
+  "documentation": "https://github.com/noahliby/hass-teslamate-integration",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/noahliby/hass-teslamate-integration/issues",
+  "version": "0.1.0"
+}
